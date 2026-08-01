@@ -1,0 +1,4 @@
+Bank,Year,Health_Score,Overall_Status,Commentary
+HDFC Bank,FY2025,87.3,Green,"All tracked metrics within healthy range, both in absolute terms and relative to peers."
+ICICI Bank,FY2025,63.9,Amber,"All tracked metrics within healthy range, both in absolute terms and relative to peers."
+SBI,FY2025,43.3,Red,"No individual metric breaches its regulatory minimum. 'Red' here reflects this bank scoring lowest RELATIVE to the other banks in this sample on the composite Health Score, not an absolute threshold breach."

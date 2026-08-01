@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temp / scratch
+error.txt
+output.txt
+verify2.py
+
+# Power BI (large binary — add only if you want it in the repo)
+# *.pbix
+
+# Excel workbook (large — consider whether to include)
+# *.xlsx
